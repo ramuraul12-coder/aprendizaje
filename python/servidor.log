@@ -1,0 +1,5 @@
+2026-11-30 10:00 INFO Servidor iniciado
+2026-11-30 10:05 WARNING Uso de memoria alto
+2026-11-30 10:07 ERROR Conexion a base de datos perdida
+2026-11-30 10:08 INFO Reintentando conexion
+2026-11-30 10:09 ERROR Tiempo de espera agotado
