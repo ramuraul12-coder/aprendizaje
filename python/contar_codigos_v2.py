@@ -4,7 +4,8 @@ lineas = [
     "192.168.0.1 GET /inicio 200",
     "192.168.0.3 POST /login 500",
     "192.168.0.2 GET /inicio 200",
-    "192.168.0.4 GET /admin 403"
+    "192.168.0.4 GET /admin 403",
+    "192.168.0.5 GET /viejo 301"
 ]
 
 conteo = {}
